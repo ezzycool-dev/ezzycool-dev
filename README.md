@@ -1,4 +1,5 @@
 # Hi, I'm Ezinne Akabueze 👋
+🌐 **Portfolio:** [ezzycool-dev.github.io](https://ezzycool-dev.github.io)
 
 Bioengineering student from Atlanta, Georgia, studying at Rice University in Houston, Texas interested in computational physiology, biomechanics, and wearable health.
 
