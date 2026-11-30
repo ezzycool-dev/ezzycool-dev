@@ -1,6 +1,6 @@
-# Hi, I'm Ezinne 👋
+# Hi, I'm Ezinne Akabueze 👋
 
-Bioengineering student at Rice University interested in computational physiology, biomechanics, and wearable health.
+Bioengineering student from Atlanta, Georgia, studying at Rice University in Houston, Texas interested in computational physiology, biomechanics, and wearable health.
 
 **What I'm working on**
 - 🫁 **Computational Respiratory Model:** built the upper airway module and integrated the team's MATLAB lung model, with automated tests for mass conservation and dead space
